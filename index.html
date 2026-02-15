@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BMW Philippines</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+    * { margin:0; padding:0; box-sizing:border-box; font-family: 'Poppins', sans-serif;}
+    body { background:#fff; color:#111; }
+
+    /* NAV */
+    nav { display:flex; justify-content:space-between; align-items:center; padding:20px 50px; background:#000; color:#fff; position:sticky; top:0; z-index:100;}
+    nav ul { display:flex; gap:25px; list-style:none; font-weight:500;}
+    nav ul li { cursor:pointer; }
+
+    /* HERO */
+    .hero { position:relative; max-height:75vh; overflow:hidden; }
+    .hero img { width:100%; object-fit:cover; height:75vh; }
+    .hero .title { position:absolute; top:50%; left:8%; transform:translateY(-50%); color:#fff; font-size:60px; font-weight:700; text-shadow:2px 2px 10px #000; }
+
+    /* SECTION HEADERS */
+    .section-title { font-size:32px; margin:40px 50px 20px; font-weight:700; }
+
+    /* CAROUSEL */
+    .carousel { display:flex; overflow-x:auto; gap:20px; padding:20px 50px; scroll-behavior:smooth; }
+    .carousel img { width:350px; height:220px; object-fit:cover; border-radius:10px; border:3px solid #ccc; }
+
+    /* GRID SECTIONS */
+    .grid { padding:0 50px; display:grid; grid-template-columns:repeat(auto-fit, minmax(280px,1fr)); gap:30px; margin-bottom:40px; }
+    .card { box-shadow:0 4px 15px rgba(0,0,0,0.1); border-radius:10px; overflow:hidden; }
+    .card img { width:100%; height:200px; object-fit:cover; }
+    .card h3, .card p { padding:10px 15px;}
+
+    footer { background:#000; color:#bbb; text-align:center; padding:20px; font-size:14px;}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+    <h1 style="font-size:28px;">BMW Philippines</h1>
+    <ul>
+        <li>Home</li>
+        <li>Models</li>
+        <li>Services</li>
+        <li>Offers</li>
+        <li>Contact</li>
+    </ul>
+</nav>
+
+<!-- HERO BANNER -->
+<section class="hero">
+    <img src="https://images.pexels.com/photos/358070/pexels-photo-358070.jpeg" alt="BMW Hero">
+    <div class="title">THE ULTIMATE DRIVING MACHINE</div>
+</section>
+
+<!-- CAROUSEL: ALL MODELS -->
+<h2 class="section-title">Explore Our Models</h2>
+<div class="carousel">
+    <img src="https://images.pexels.com/photos/210019/pexels-photo-210019.jpeg" alt="BMW Series 1">
+    <img src="https://images.pexels.com/photos/1149831/pexels-photo-1149831.jpeg" alt="BMW Series 3">
+    <img src="https://images.pexels.com/photos/1402787/pexels-photo-1402787.jpeg" alt="BMW X5 SUV">
+    <img src="https://images.pexels.com/photos/210019/pexels-photo-210019.jpeg" alt="BMW M8">
+</div>
+
+<!-- FEATURED MODELS -->
+<h2 class="section-title">Featured Models</h2>
+<div class="grid">
+    <div class="card">
+        <img src="https://images.pexels.com/photos/1149831/pexels-photo-1149831.jpeg">
+        <h3>BMW 3 Series</h3>
+        <p>Elegant and performance-oriented sedan for everyday luxury.</p>
+    </div>
+    <div class="card">
+        <img src="https://images.pexels.com/photos/1402787/pexels-photo-1402787.jpeg">
+        <h3>BMW X5 SUV</h3>
+        <p>Spacious and powerful SUV for comfort and capability.</p>
+    </div>
+    <div class="card">
+        <img src="https://images.pexels.com/photos/114963/pexels-photo-114963.jpeg">
+        <h3>BMW M4 Competition</h3>
+        <p>High-performance sports car with cutting-edge dynamics.</p>
+    </div>
+    <div class="card">
+        <img src="https://images.pexels.com/photos/1016754/pexels-photo-1016754.jpeg">
+        <h3>BMW iX & i4</h3>
+        <p>Electric mobility with futuristic innovation and range.</p>
+    </div>
+</div>
+
+<!-- DIGITAL SERVICES -->
+<h2 class="section-title">BMW Digital Services & Features</h2>
+<div class="grid">
+    <div class="card">
+        <img src="https://images.pexels.com/photos/189293/pexels-photo-189293.jpeg">
+        <h3>BMW ConnectedDrive</h3>
+        <p>Stay connected with navigation, safety features and apps.</p>
+    </div>
+    <div class="card">
+        <img src="https://images.pexels.com/photos/305070/pexels-photo-305070.jpeg">
+        <h3>BMW Maps</h3>
+        <p>Smart navigation for accurate and intuitive routing.</p>
+    </div>
+    <div class="card">
+        <img src="https://images.pexels.com/photos/5081929/pexels-photo-5081929.jpeg">
+        <h3>My BMW App</h3>
+        <p>Control vehicle functions from your phone with convenience.</p>
+    </div>
+    <div class="card">
+        <img src="https://images.pexels.com/photos/305070/pexels-photo-305070.jpeg">
+        <h3>Intelligent Safety</h3>
+        <p>Advanced driver assist tech for safe journeys.</p>
+    </div>
+</div>
+
+<!-- OFFERS AND PROMOS -->
+<h2 class="section-title">Latest News & Offers</h2>
+<div class="grid">
+    <div class="card">
+        <img src="https://images.pexels.com/photos/104827/cars-night-lights-speed-104827.jpeg">
+        <h3>New M5 Hybrid</h3>
+        <p>Experience ultimate performance with hybrid power.</p>
+    </div>
+    <div class="card">
+        <img src="https://images.pexels.com/photos/1149831/pexels-photo-1149831.jpeg">
+        <h3>Discount Events</h3>
+        <p>Special offers on select BMW models available now!</p>
+    </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+    © 2026 BMW Philippines • All Rights Reserved
+</footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BMW | The Ultimate Driving Machine</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#000;
+    color:#fff;
+    overflow-x:hidden;
+}
+
+/* NAVIGATION */
+nav{
+    position:fixed;
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+    background:rgba(0,0,0,0.4);
+    backdrop-filter:blur(10px);
+    z-index:1000;
+}
+
+nav h1{
+    font-size:28px;
+    letter-spacing:2px;
+}
+
+nav ul{
+    display:flex;
+    gap:30px;
+    list-style:none;
+}
+
+nav ul li{
+    cursor:pointer;
+    transition:0.3s;
+}
+
+nav ul li:hover{
+    color:#00aaff;
+}
+
+/* HERO VIDEO */
+.hero{
+    height:100vh;
+    position:relative;
+    overflow:hidden;
+}
+
+.hero video{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.hero::after{
+    content:"";
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:linear-gradient(to bottom, rgba(0,0,0,0.5), rgba(0,0,0,0.8));
+}
+
+.hero-content{
+    position:absolute;
+    top:50%;
+    left:8%;
+    transform:translateY(-50%);
+    z-index:2;
+}
+
+.hero-content h2{
+    font-size:70px;
+    background:linear-gradient(to right,#00aaff,#ffffff);
+    -webkit-background-clip:text;
+    color:transparent;
+}
+
+.hero-content p{
+    margin-top:20px;
+    font-size:20px;
+    max-width:500px;
+}
+
+/* BUTTON */
+.btn{
+    display:inline-block;
+    margin-top:30px;
+    padding:12px 35px;
+    background:#00aaff;
+    color:#000;
+    font-weight:600;
+    border-radius:30px;
+    text-decoration:none;
+    transition:0.4s;
+}
+
+.btn:hover{
+    background:#fff;
+}
+
+/* SECTION */
+.section{
+    padding:100px 80px;
+}
+
+.section h2{
+    font-size:40px;
+    margin-bottom:40px;
+    text-align:center;
+}
+
+/* CAR GRID */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:40px;
+}
+
+.card{
+    background:rgba(255,255,255,0.05);
+    backdrop-filter:blur(15px);
+    border-radius:20px;
+    overflow:hidden;
+    transition:0.5s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card h3{
+    padding:20px;
+    color:#00aaff;
+}
+
+.card p{
+    padding:0 20px 20px;
+}
+
+/* VIDEO SHOWCASE */
+.video-section{
+    position:relative;
+    height:80vh;
+    overflow:hidden;
+}
+
+.video-section video{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.video-overlay{
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.6);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+}
+
+.video-overlay h2{
+    font-size:50px;
+}
+
+/* FOOTER */
+footer{
+    background:#111;
+    padding:30px;
+    text-align:center;
+    color:#888;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+    <h1>BMW</h1>
+    <ul>
+        <li>Home</li>
+        <li>Models</li>
+        <li>Performance</li>
+        <li>Electric</li>
+        <li>Contact</li>
+    </ul>
+</nav>
+
+<!-- HERO VIDEO -->
+<section class="hero">
+    <video autoplay muted loop>
+        <source src="https://cdn.coverr.co/videos/coverr-sports-car-driving-on-the-road-1573/1080p.mp4" type="video/mp4">
+    </video>
+
+    <div class="hero-content">
+        <h2>THE ULTIMATE<br>DRIVING MACHINE</h2>
+        <p>Experience precision engineering, unmatched luxury, and dynamic performance.</p>
+        <a href="#" class="btn">Explore Models</a>
+    </div>
+</section>
+
+<!-- MODELS -->
+<section class="section">
+    <h2>Featured BMW Models</h2>
+    <div class="grid">
+        <div class="card">
+            <img src="https://images.pexels.com/photos/1149831/pexels-photo-1149831.jpeg">
+            <h3>BMW 3 Series</h3>
+            <p>Sporty elegance combined with cutting-edge innovation.</p>
+        </div>
+        <div class="card">
+            <img src="https://images.pexels.com/photos/1402787/pexels-photo-1402787.jpeg">
+            <h3>BMW X5</h3>
+            <p>Luxury SUV engineered for performance and comfort.</p>
+        </div>
+        <div class="card">
+            <img src="https://images.pexels.com/photos/114963/pexels-photo-114963.jpeg">
+            <h3>BMW M4</h3>
+            <p>Pure motorsport DNA built for thrill seekers.</p>
+        </div>
+    </div>
+</section>
+
+<!-- CINEMATIC VIDEO SECTION -->
+<section class="video-section">
+    <video autoplay muted loop>
+        <source src="https://cdn.pixabay.com/videos/your‑downloaded‑video.mp4" type="video/mp4">
+    </video>
+
+    <div class="video-overlay">
+        <h2>Feel the Power</h2>
+        <p>Performance that moves you.</p>
+        <a href="#" class="btn">Discover Performance</a>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    © 2026 BMW Philippines | Luxury. Performance. Innovation.
+</footer>
+
+</body>
+</html>
